@@ -1,0 +1,71 @@
+version: "3.9"
+
+services:
+  # ── FastAPI backend (agent + REST API) ────────────────────────────────
+  backend:
+    build:
+      context: .
+      target: backend
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    env_file: .env
+    environment:
+      - DATA_DIR=/app/data/uploads
+      - CHART_OUTPUT_DIR=/app/outputs/charts
+      - SQLITE_DB_PATH=/app/outputs/history.db
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    depends_on:
+      - filesystem-mcp
+      - sqlite-mcp
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ── Filesystem MCP server ─────────────────────────────────────────────
+  filesystem-mcp:
+    build:
+      context: .
+      target: backend
+    command: python mcp_servers/filesystem_server.py
+    ports:
+      - "${FILESYSTEM_MCP_PORT:-8001}:8001"
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    restart: unless-stopped
+
+  # ── SQLite MCP server ─────────────────────────────────────────────────
+  sqlite-mcp:
+    build:
+      context: .
+      target: backend
+    command: python mcp_servers/sqlite_server.py
+    ports:
+      - "${SQLITE_MCP_PORT:-8002}:8002"
+    volumes:
+      - ./outputs:/app/outputs
+    restart: unless-stopped
+
+  # ── React frontend (dev server – swap for nginx in prod) ─────────────
+  frontend:
+    build:
+      context: ./frontend
+      target: dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_BASE=http://localhost:8000
+    depends_on:
+      - backend
+
+volumes:
+  outputs:
+  data:

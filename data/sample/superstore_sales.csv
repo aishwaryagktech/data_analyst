@@ -1,0 +1,31 @@
+Order ID,Order Date,Ship Date,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit,Region
+CA-2023-152156,2023-01-08,2023-01-11,Furniture,Bookcases,Bush Somerset Collection Bookcase,261.96,2,0,41.91,South
+CA-2023-152157,2023-01-08,2023-01-11,Furniture,Chairs,Hon Deluxe Fabric Upholstered Stacking Chairs,731.94,3,0,219.58,South
+CA-2023-138688,2023-01-10,2023-01-14,Office Supplies,Labels,Self-Adhesive Address Labels,14.62,2,0,6.87,South
+US-2023-108966,2023-01-13,2023-01-15,Office Supplies,Storage,Eldon Fold N Roll Cart System,957.58,5,0.45,-383.03,East
+CA-2023-115812,2023-01-16,2023-01-21,Furniture,Tables,Bretford CR4500 Series Slim Rectangular Table,22638.48,5,0.2,2729.83,East
+CA-2023-115813,2023-02-02,2023-02-05,Technology,Phones,Apple Smart Phone,2573.82,4,0,811.94,West
+CA-2023-115814,2023-02-10,2023-02-14,Technology,Accessories,Logitech Wireless Mouse,235.50,3,0,82.43,West
+CA-2023-115815,2023-02-15,2023-02-18,Office Supplies,Binders,Avery Binding System,6.95,1,0.2,1.39,Central
+CA-2023-115816,2023-03-01,2023-03-05,Furniture,Chairs,Ergonomic Office Chair Pro,1299.99,1,0,285.00,South
+CA-2023-115817,2023-03-10,2023-03-13,Technology,Copiers,Canon imageCLASS Copier,6719.99,2,0,1007.99,East
+CA-2023-115818,2023-03-22,2023-03-26,Office Supplies,Paper,Staples Copy Paper 8.5x11,35.98,2,0,15.26,West
+CA-2023-115819,2023-04-04,2023-04-08,Technology,Phones,Samsung Galaxy S23,849.99,1,0,169.99,Central
+CA-2023-115820,2023-04-12,2023-04-15,Furniture,Bookcases,Sauder 5-Shelf Bookcase,189.99,2,0.1,28.50,South
+CA-2023-115821,2023-05-01,2023-05-05,Technology,Accessories,Anker USB Hub 7-Port,45.99,5,0,22.99,West
+CA-2023-115822,2023-05-14,2023-05-18,Office Supplies,Binders,Cardinal Premier Easy Open Binder,19.99,3,0,7.50,East
+CA-2023-115823,2023-06-03,2023-06-07,Furniture,Tables,IKEA Bekant Desk,299.00,1,0,44.85,Central
+CA-2023-115824,2023-06-20,2023-06-24,Technology,Phones,iPhone 14 Pro,1099.00,3,0,219.80,West
+CA-2023-115825,2023-07-08,2023-07-12,Office Supplies,Storage,Sterilite Storage Box Set,49.99,4,0,17.50,South
+CA-2023-115826,2023-07-19,2023-07-22,Technology,Accessories,Logitech MX Master 3 Mouse,99.99,2,0,29.97,East
+CA-2023-115827,2023-08-05,2023-08-09,Furniture,Chairs,Steelcase Leap Chair,1449.00,1,0,362.25,Central
+CA-2023-115828,2023-08-14,2023-08-17,Office Supplies,Paper,HP Premium32 Paper,64.49,5,0,25.80,West
+CA-2023-115829,2023-09-01,2023-09-05,Technology,Copiers,Brother HL-L2350DW Printer,249.99,2,0.1,37.49,East
+CA-2023-115830,2023-09-18,2023-09-22,Furniture,Bookcases,IKEA KALLAX Shelf,139.00,3,0,27.80,South
+CA-2023-115831,2023-10-02,2023-10-06,Technology,Phones,Google Pixel 8,699.00,2,0,139.80,West
+CA-2023-115832,2023-10-15,2023-10-18,Office Supplies,Labels,Avery Multi-Use Labels,12.99,4,0,5.86,Central
+CA-2023-115833,2023-11-01,2023-11-05,Furniture,Tables,Lifetime Folding Table,89.99,3,0,13.50,East
+CA-2023-115834,2023-11-20,2023-11-24,Technology,Accessories,Apple Magic Keyboard,99.00,4,0,29.70,West
+CA-2023-115835,2023-12-05,2023-12-09,Office Supplies,Binders,Wilson Jones Heavy-Duty Binder,24.99,6,0.15,9.37,South
+CA-2023-115836,2023-12-18,2023-12-22,Technology,Phones,OnePlus 11,699.99,1,0,139.99,Central
+CA-2023-115837,2023-12-28,2023-12-31,Furniture,Chairs,Flash Furniture Mesh Chair,159.99,2,0,31.99,East
